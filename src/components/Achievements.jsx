@@ -68,10 +68,43 @@ const Achievements = () => {
           <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3z" />
         </svg>
       ),
-      title: 'Track & Field Champion',
-      organization: 'School & College Level',
-      year: '2002-2006',
-      description: 'Participated and won various track and field events',
+      title: 'Cluster Girls Championship - Class Winner',
+      organization: 'Shraddha Children\'s Academy, Kotivakkam',
+      year: '2022',
+      description: 'Won cluster-level girls championship for class',
+    },
+    {
+      icon: (
+        <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 20 20">
+          <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3z" />
+        </svg>
+      ),
+      title: 'Cluster Football - 3rd Place',
+      organization: 'Boys Tennis Team',
+      year: '2022-2024',
+      description: 'Achieved 3rd place in cluster-level football tournament',
+    },
+    {
+      icon: (
+        <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 20 20">
+          <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3z" />
+        </svg>
+      ),
+      title: 'Inter School Tournament Winner',
+      organization: 'Veals Tournament',
+      year: '2024',
+      description: 'Champion in inter-school tournament competition',
+    },
+    {
+      icon: (
+        <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 20 20">
+          <path fillRule="evenodd" d="M3 3a1 1 0 000 2v8a2 2 0 002 2h2.586l-1.293 1.293a1 1 0 101.414 1.414L10 15.414l2.293 2.293a1 1 0 001.414-1.414L12.414 15H15a2 2 0 002-2V5a1 1 0 100-2H3z" clipRule="evenodd" />
+        </svg>
+      ),
+      title: 'U-18 Football Champion',
+      organization: 'Chiranjeelu',
+      year: '2023-2024',
+      description: 'Multiple tournament winner in U-18 football category',
     },
   ];
 
